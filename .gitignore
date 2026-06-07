@@ -1,0 +1,25 @@
+# Source archive — raw photos, design files, IG carousels; not deployed
+uploads/
+
+# Claude Code workspace
+.claude/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (if tooling is ever added)
+node_modules/

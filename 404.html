@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 — Stránka nenájdená | AutoFlex Žilina</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/autoflex_favicon.svg">
+<meta name="theme-color" content="#3FAB3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Chakra+Petch:ital,wght@0,500;0,600;0,700;1,600&family=IBM+Plex+Sans:wght@400;500;600&family=Saira:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="autoflex.css">
+<style>
+.hdr:not(.scrolled) .logo .logo-dark{display:none}
+.hdr:not(.scrolled) .logo .logo-gray{display:block}
+.err-section{min-height:100vh;display:flex;align-items:center;justify-content:center;
+  background:var(--ink);padding:120px 40px 80px;text-align:center}
+.err-inner{max-width:560px}
+.err-code{font-family:var(--f-display);font-style:italic;font-weight:800;
+  font-size:clamp(120px,22vw,200px);line-height:.85;color:var(--green);
+  text-transform:uppercase;letter-spacing:-.02em;display:block}
+.err-title{font-family:var(--f-display);font-style:italic;font-weight:700;
+  font-size:clamp(24px,4vw,36px);text-transform:uppercase;color:#fff;
+  margin:16px 0 20px;letter-spacing:-.01em}
+.err-text{font-size:16px;color:#9aa39d;line-height:1.6;margin-bottom:40px}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Preskočiť na obsah</a>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr" id="hdr">
+  <div class="hdr-inner">
+    <a href="index.html" class="logo">
+      <img src="assets/autoflex_logo.svg" alt="AutoFlex — domovská stránka" class="logo-dark">
+      <img src="assets/logo-vector.svg" alt="" class="logo-gray">
+    </a>
+    <nav class="nav-links" aria-label="Hlavná navigácia">
+      <a href="index.html">Domov</a>
+      <a href="sluzby.html">Služby</a>
+      <a href="index.html#o-nas">O nás</a>
+      <a href="index.html#cennik">Cenník</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+    <div class="right">
+      <a href="index.html#objednavka" class="btn btn-green">Objednať sa<svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg></a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Otvoriť menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Domov</a>
+  <a href="sluzby.html"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Služby</a>
+  <a href="index.html#o-nas"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>O nás</a>
+  <a href="index.html#cennik"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Cenník</a>
+  <a href="kontakt.html"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Kontakt</a>
+  <a href="index.html#objednavka" class="btn btn-green mm-cta">Objednať sa<svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg></a>
+</div>
+
+<main id="main">
+  <section class="err-section">
+    <div class="err-inner">
+      <span class="err-code" aria-hidden="true">404</span>
+      <h1 class="err-title">Stránka nenájdená</h1>
+      <p class="err-text">Hľadaná stránka neexistuje alebo bola presunutá.<br>Vráťte sa na domovskú stránku a pokračujte ďalej.</p>
+      <a href="index.html" class="btn btn-green">Späť na domovskú<svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg></a>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ftr">
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">
+        <img src="assets/autoflex_logo_white.svg" alt="AutoFlex">
+        <p>Autoservis s tradíciou v Žiline. Mechanika, elektrika, diagnostika a pneuservis pod jednou strechou.</p>
+        <div class="ftr-social">
+          <h4>Sledujte nás</h4>
+          <div class="ftr-social-icons">
+            <a href="https://www.instagram.com/autoflex_zilina/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+            <a href="https://www.facebook.com/p/Autoflex-61571059417357/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <nav aria-label="Rýchla navigácia">
+        <h4>Navigácia</h4>
+        <ul>
+          <li><a href="sluzby.html">Služby</a></li>
+          <li><a href="index.html#o-nas">O nás</a></li>
+          <li><a href="index.html#recenzie">Recenzie</a></li>
+          <li><a href="index.html#cennik">Cenník</a></li>
+          <li><a href="index.html#objednavka">Objednať sa</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Kontakt</h4>
+        <ul>
+          <li class="ci"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>M. R. Štefánika 71,<br>010 01 Žilina</li>
+          <li class="ci"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+421903528064">+421 903 528 064</a></li>
+          <li class="ci"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:autoflex@autoflex.sk">autoflex@autoflex.sk</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Otváracie hodiny</h4>
+        <div class="hours">
+          <span>Pondelok – Piatok <b>8:00 – 17:00</b></span>
+          <span>Sobota <b>Zatvorené</b></span>
+          <span>Nedeľa <b>Zatvorené</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 AutoFlex, s.r.o. · IČO: 46101241 · Všetky práva vyhradené · <a href="ochrana-osobnych-udajov.html" style="color:inherit">Ochrana osobných údajov</a></span>
+      <img src="assets/logo-vector.svg" alt="" class="ftr-logo" aria-hidden="true">
+    </div>
+  </div>
+</footer>
+
+<script>
+  const hdr = document.getElementById('hdr');
+  const logoDark = hdr.querySelector('.logo-dark');
+  const logoGray = hdr.querySelector('.logo-gray');
+  const onScroll = () => {
+    const scrolled = window.scrollY > 40;
+    hdr.classList.toggle('scrolled', scrolled);
+    if (logoDark) logoDark.style.display = scrolled ? '' : 'none';
+    if (logoGray) logoGray.style.display = scrolled ? 'none' : 'block';
+  };
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  const burger = document.getElementById('burger');
+  const mm = document.getElementById('mobileMenu');
+  const toggleMenu = (open) => {
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Zatvoriť menu' : 'Otvoriť menu');
+    mm.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  burger.addEventListener('click', () => toggleMenu(!mm.classList.contains('open')));
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => toggleMenu(false)));
+</script>
+</body>
+</html>

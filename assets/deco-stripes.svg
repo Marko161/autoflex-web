@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 600" width="210" height="600">
+  <!-- Dark stripe — 44px wide, skewX(-12deg) from top -->
+  <polygon points="128,0 172,0 45,600 1,600" fill="#0E1110"/>
+  <!-- Green stripe — 14px wide, 20px gap -->
+  <polygon points="192,0 206,0 79,600 65,600" fill="#3FAB3E"/>
+</svg>

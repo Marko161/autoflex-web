@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoFlex — Autoservis a pneuservis v Žiline</title>
+<meta name="description" content="AutoFlex Žilina — autoservis, pneuservis, diagnostika vozidiel, mechanické a elektrikárske práce. Viac ako 20 rokov skúseností. Objednajte sa ešte dnes.">
+<link rel="canonical" href="https://autoflex.sk/">
+<link rel="icon" href="assets/autoflex_favicon.svg">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sk_SK">
+<meta property="og:site_name" content="AutoFlex">
+<meta property="og:title" content="AutoFlex — Autoservis a pneuservis v Žiline">
+<meta property="og:description" content="AutoFlex Žilina — autoservis, pneuservis, diagnostika vozidiel, mechanické a elektrikárske práce. Viac ako 20 rokov skúseností. Objednajte sa ešte dnes.">
+<meta property="og:url" content="https://autoflex.sk/">
+<meta property="og:image" content="https://autoflex.sk/assets/autoflex-hero.webp">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AutoFlex — Autoservis a pneuservis v Žiline">
+<meta name="twitter:description" content="AutoFlex Žilina — autoservis, pneuservis, diagnostika vozidiel, mechanické a elektrikárske práce. Viac ako 20 rokov skúseností. Objednajte sa ešte dnes.">
+<meta name="twitter:image" content="https://autoflex.sk/assets/autoflex-hero.webp">
+
+<meta name="theme-color" content="#3FAB3E">
+
+<!-- LocalBusiness structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "AutoFlex",
+  "description": "Autoservis a pneuservis v Žiline — mechanické, elektrikárske práce, diagnostika a pneuservis.",
+  "url": "https://autoflex.sk",
+  "telephone": "+421903528064",
+  "email": "autoflex@autoflex.sk",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "M. R. Štefánika 71",
+    "addressLocality": "Žilina",
+    "postalCode": "010 01",
+    "addressCountry": "SK"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 49.22129327421148,
+    "longitude": 18.751967766933557
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "08:00",
+      "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday"],
+      "opens": "00:00",
+      "closes": "00:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Sunday"],
+      "opens": "00:00",
+      "closes": "00:00"
+    }
+  ],
+  "priceRange": "€€",
+  "image": "https://autoflex.sk/assets/autoflex-hero.webp"
+}
+</script>
+
+<link rel="preload" as="image" href="assets/autoflex-hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Chakra+Petch:ital,wght@0,500;0,600;0,700;1,600&family=IBM+Plex+Sans:wght@400;500;600&family=Saira:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="autoflex.css">
+<style>
+/* v5 — showroom, BMW E30 + AutoFlex branding */
+.hero .diag .panel{width:100%;clip-path:none}
+.hero .diag .panel img{clip-path:none;transform:none;object-position:55% 50%}
+.hero .diag .panel .panel-tint{background:linear-gradient(100deg,rgba(14,17,16,.97) 0%,rgba(14,17,16,.85) 28%,rgba(14,17,16,.42) 60%,rgba(14,17,16,.05) 100%);mix-blend-mode:normal}
+.hero .diag .stripe,.hero .diag .stripe.s2{display:none}
+.hero h1{color:#fff}
+.hero .sub{color:#c5cec8}
+.hero .eyebrow{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.hero .btn-ghost{color:#fff}
+.hero .scroll-cue{color:rgba(255,255,255,.4)}
+.hdr:not(.scrolled) .nav-links a{color:rgba(255,255,255,.85)}
+.hdr:not(.scrolled) .nav-links a.active,.hdr:not(.scrolled) .nav-links a:hover{color:var(--green)}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Preskočiť na obsah</a>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr" id="hdr">
+  <div class="hdr-inner">
+    <a href="#top" class="logo">
+      <img src="assets/autoflex_logo.svg" alt="AutoFlex — domovská stránka" class="logo-dark">
+      <img src="assets/logo-vector.svg" alt="" class="logo-gray">
+    </a>
+    <nav class="nav-links" aria-label="Hlavná navigácia">
+      <a href="#top" class="active">Domov</a>
+      <a href="sluzby.html">Služby</a>
+      <a href="#o-nas">O nás</a>
+      <a href="#cennik">Cenník</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+    <div class="right">
+      <a href="#objednavka" class="btn btn-green">Objednať sa<svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg></a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Otvoriť menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#top"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Domov</a>
+  <a href="sluzby.html"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Služby</a>
+  <a href="#o-nas"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>O nás</a>
+  <a href="#cennik"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Cenník</a>
+  <a href="kontakt.html"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Kontakt</a>
+  <a href="#objednavka" class="btn btn-green mm-cta">Objednať sa<svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg></a>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="diag" aria-hidden="true">
+    <div class="panel"><img src="assets/autoflex-hero.webp" alt="Prijímacia kancelária AutoFlex Žilina" width="1536" height="1024" fetchpriority="high"><div class="panel-tint"></div></div>
+    <div class="stripe"></div>
+    <div class="stripe s2"></div>
+  </div>
+  <div class="inner">
+    <div class="copy">
+      <div class="eyebrow"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Autoservis · Pneuservis · Žilina</div>
+      <h1>Drž krok<br>so svojím <em>autom.</em></h1>
+      <p class="sub">Diagnostika, mechanika, elektrika aj pneuservis na jednom mieste. Posuň sa ďalej — o zvyšok sa postaráme my.</p>
+      <div class="cta">
+        <a href="#objednavka" class="btn btn-green">Objednať termín<svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg></a>
+        <a href="sluzby.html" class="btn btn-ghost">Naše služby</a>
+      </div>
+    </div>
+    <div class="hero-contact">
+      <div class="hero-contact-item phone">
+        <div class="hero-contact-text">
+          <span class="hero-contact-label">Zavolajte nám</span>
+          <a href="tel:+421903528064" class="hero-contact-tel">+421 903 528 064</a>
+        </div>
+        <div class="hero-contact-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+      </div>
+      <div class="hero-contact-item">
+        <div class="hero-contact-text">
+          <span class="hero-contact-label">Email</span>
+          <a href="mailto:autoflex@autoflex.sk" class="hero-contact-email">autoflex@autoflex.sk</a>
+        </div>
+        <div class="hero-contact-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">Posuň nižšie<div class="chevs"><i></i><i></i></div></div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats" aria-label="Štatistiky autoservisu">
+  <div class="wrap">
+    <div class="stat reveal"><b>20<i aria-hidden="true">+</i></b><span>rokov skúseností</span></div>
+    <div class="stat reveal d1"><b>2000<i aria-hidden="true">+</i></b><span>opravených áut ročne</span></div>
+    <div class="stat reveal d2"><b>20k<i aria-hidden="true">+</i></b><span>vymenených dielov</span></div>
+    <div class="stat reveal d3"><b>200k<i aria-hidden="true">+</i></b><span>litrov motorového oleja</span></div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="sluzby">
+  <div class="wrap">
+    <div class="s-head reveal">
+      <div class="eyebrow"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Čo ponúkame</div>
+      <h2>Naše <em>služby</em></h2>
+      <p>Komplexná starostlivosť o vozidlá — od pravidelnej údržby až po náročné opravy. Kvalitné diely a profesionálny prístup.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal svc-has-photo" tabindex="0"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><img class="svc-bg" src="assets/autoflex-mechanicke-prace.webp" alt="" aria-hidden="true" loading="lazy" style="object-position:center 25%"><h3>Mechanické práce</h3><p>Postaráme sa o opravy motora, podvozku, bŕzd, spojky aj výfukového systému. Robíme aj poctivú motorárčinu — kompletné opravy motorov, ktorým sa mnohé servisy radšej vyhýbajú. Vďaka skúsenostiam pristupujeme ku každému vozidlu zodpovedne a s dôrazom na kvalitu.</p></div>
+      <div class="svc reveal d1 svc-has-photo" tabindex="0"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></div><img class="svc-bg" src="assets/autoflex-elektrika.webp" alt="" aria-hidden="true" loading="lazy" style="object-position:center center"><h3>Elektrikárske práce</h3><p>Riešime poruchy elektroinštalácie, osvetlenia, štartéra, alternátora aj problémy s riadiacimi jednotkami. Zabezpečíme aj montáž a zapojenie prídavného osvetlenia a majákov. Moderné autá sú plné elektroniky a my vieme nájsť a odstrániť aj skryté závady.</p></div>
+      <div class="svc reveal d2 svc-has-photo" tabindex="0"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg></div><img class="svc-bg" src="assets/autoflex-diagnostika.webp" alt="" aria-hidden="true" loading="lazy" style="object-position:center center"><h3>Diagnostika vozidiel</h3><p>Profesionálna diagnostika vozidiel odhalí príčinu poruchy rýchlo a presne. Používame značkové diagnostické nástroje podľa typu vozidla, načítame chybové kódy a presne určíme, čo treba opraviť.</p></div>
+      <div class="svc reveal svc-has-photo" tabindex="0"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M6 12c0-1.7.7-3.2 1.8-4.2"/><circle cx="12" cy="12" r="2"/><path d="M18 12c0 1.7-.7 3.2-1.8 4.2"/></svg></div><img class="svc-bg" src="assets/autoflex-pneuservis.webp" alt="" aria-hidden="true" loading="lazy" style="object-position:center 55%;transform:scale(1.5);transform-origin:center 55%"><h3>Pneuservis</h3><p>Kompletný pneuservis v Žiline — prezúvanie, vyvažovanie, opravy defektov, rovnanie diskov aj predaj pneumatík. Postaráme sa o vaše letné aj zimné gumy rýchlo a precízne.</p></div>
+      <div class="svc reveal d1 svc-has-photo" tabindex="0"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><line x1="2" x2="22" y1="12" y2="12"/><line x1="12" x2="12" y1="2" y2="22"/><path d="m20 16-4-4 4-4"/><path d="m4 8 4 4-4 4"/><path d="m16 4-4 4-4-4"/><path d="m8 20 4-4 4 4"/></svg></div><img class="svc-bg" src="assets/autoflex-klimatizacia.webp" alt="" aria-hidden="true" loading="lazy" style="object-position:center center;transform:scale(1.56);transform-origin:center 65%"><h3>Klimatizácie</h3><p>Plnenie, čistenie, dezinfekcia aj detekcia únikov klimatizácie pre svieži a zdravý vzduch v aute. Postaráme sa o to, aby vaša klíma chladila tak, ako má.</p></div>
+      <div class="svc reveal d2 svc-has-photo" tabindex="0"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></div><img class="svc-bg" src="assets/autoflex-stk.webp" alt="" aria-hidden="true" loading="lazy" style="object-position:center 35%;transform:scale(2);transform-origin:center 35%"><h3>Príprava na STK</h3><p>Skontrolujeme vaše vozidlo pred technickou a emisnou kontrolou a odstránime prípadné nedostatky. STK vieme aj kompletne vybaviť za vás — vy sa o nič nestaráte.</p></div>
+    </div>
+    <div class="svc-more reveal">
+      <a href="sluzby.html" class="btn btn-dark">Všetky naše služby<svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT / WHY ============ -->
+<section class="section about" id="o-nas">
+  <div class="wrap">
+    <div class="grid">
+      <div class="media reveal">
+        <img class="about-photo" src="assets/autoflex-team.webp" alt="Tím AutoFlex v Žiline" width="900" height="1350" loading="lazy">
+        <div class="tag-card" aria-hidden="true"><b>Žilina</b><span>M. R. Štefánika 71</span></div>
+      </div>
+      <div class="txt">
+        <div class="eyebrow"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Kto sme</div>
+        <div class="s-head reveal" style="margin-bottom:24px">
+          <h2>Viac než len <em>autoservis</em></h2>
+          <p>Sme rodinný autoservis s viac ako 20-ročnými skúsenosťami v oblasti údržby a opráv vozidiel. Naším cieľom je udržať vaše auto v špičkovom stave.</p>
+        </div>
+        <ul>
+          <li class="reveal d1"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><div><b>Najlepšie ceny</b><p>Férové a cenovo dostupné služby pre každého, bez skrytých poplatkov.</p></div></li>
+          <li class="reveal d2"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><div><b>Skúsenosti</b><p>Pokrývame všetko od pravidelnej údržby až po náročné opravy.</p></div></li>
+          <li class="reveal d3"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><div><b>Vyškolení majstri</b><p>Naši mechanici sú pravidelne preškoľovaní a certifikovaní.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="section" id="recenzie">
+  <div class="wrap">
+    <div class="rev-top">
+      <div class="s-head reveal" style="margin-bottom:0">
+        <div class="eyebrow"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Recenzie</div>
+        <h2>Čo o nás hovoria <em>klienti</em></h2>
+      </div>
+      <a class="rev-rating reveal d1" href="https://www.google.com/maps/place/AutoFlex,+s.r.o./@49.2212059,18.7493827,17z/data=!4m8!3m7!1s0x47145eaa55545f9d:0x7960afc6c38afd3b!8m2!3d49.2212059!4d18.7519576!9m1!1b1!16s%2Fg%2F11csc8l8_n" target="_blank" rel="noopener noreferrer">
+        <div class="big" aria-hidden="true">4,7</div>
+        <div>
+          <div class="stars" aria-label="4,7 z 5 hviezdičiek">★★★★☆</div>
+          <small>Hodnotenie na Google</small>
+        </div>
+      </a>
+    </div>
+    <div class="rev-grid">
+      <div class="rev reveal">
+        <div class="q" aria-hidden="true">"</div>
+        <div class="stars" aria-label="5 z 5 hviezdičiek">★★★★★</div>
+        <p>Profesionálny prístup a férové ceny. Auto mi opravili rýchlo a problém vyriešili na prvýkrát. Jednoznačne odporúčam.</p>
+        <div class="who"><div class="av" aria-hidden="true">MK</div><div><b>Martin Kováč</b><span>Žilina</span></div></div>
+      </div>
+      <div class="rev reveal d1">
+        <div class="q" aria-hidden="true">"</div>
+        <div class="stars" aria-label="5 z 5 hviezdičiek">★★★★★</div>
+        <p>Konečne servis, ktorému dôverujem. Všetko mi vysvetlili, nič mi nenútili. Pneuservis za super peniaze.</p>
+        <div class="who"><div class="av" aria-hidden="true">JH</div><div><b>Jana Holubová</b><span>Bytčica</span></div></div>
+      </div>
+      <div class="rev reveal d2">
+        <div class="q" aria-hidden="true">"</div>
+        <div class="stars" aria-label="5 z 5 hviezdičiek">★★★★★</div>
+        <p>Šikovní chlapi, moderné vybavenie a príjemné jednanie. Diagnostiku spravili dôkladne. Vrátim sa.</p>
+        <div class="who"><div class="av" aria-hidden="true">PN</div><div><b>Peter Novák</b><span>Žilina</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PARTNERS ============ -->
+<section class="section partners" id="partneri">
+  <div class="wrap">
+    <div class="s-head center reveal">
+      <div class="eyebrow"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Dlhodobí partneri</div>
+      <h2>Rokmi overená <em>spolupráca</em></h2>
+      <p>Firmy a inštitúcie, ktoré nám dlhodobo dôverujú a s ktorými spolupracujeme na pravidelnej báze.</p>
+    </div>
+  </div>
+  <div class="marquee" aria-label="Naši dlhodobí partneri">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <img src="assets/partneri/uniza.png"       alt="Žilinská univerzita (UNIZA)">
+        <img src="assets/partneri/mesto-zilina.png" alt="Mesto Žilina">
+        <img src="assets/partneri/lesy-sr.png"      alt="Lesy SR">
+        <img src="assets/partneri/zvjs.png"         alt="ZVJS">
+        <img src="assets/partneri/saroute.png"      alt="Saroute">
+        <img src="assets/partneri/ingdop.png"       alt="Ingdop">
+        <img src="assets/partneri/mpza.png"         alt="MPZA">
+        <img src="assets/partneri/logo-ip.png"      alt="IP">
+        <img src="assets/partneri/point.jpg"        alt="Point">
+        <img src="assets/partneri/partner.svg"      alt="Partner AutoFlex">
+        <img src="assets/partneri/opravycerpadiel.svg" alt="Opravy čerpadiel">
+      </div>
+      <div class="marquee-group" aria-hidden="true">
+        <img src="assets/partneri/uniza.png"       alt="">
+        <img src="assets/partneri/mesto-zilina.png" alt="">
+        <img src="assets/partneri/lesy-sr.png"      alt="">
+        <img src="assets/partneri/zvjs.png"         alt="">
+        <img src="assets/partneri/saroute.png"      alt="">
+        <img src="assets/partneri/ingdop.png"       alt="">
+        <img src="assets/partneri/mpza.png"         alt="">
+        <img src="assets/partneri/logo-ip.png"      alt="">
+        <img src="assets/partneri/point.jpg"        alt="">
+        <img src="assets/partneri/partner.svg"      alt="">
+        <img src="assets/partneri/opravycerpadiel.svg" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="section" id="cennik">
+  <div class="wrap">
+    <div class="s-head reveal">
+      <div class="eyebrow"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Cenník</div>
+      <h2>Jasné ceny, <em>bez prekvapení</em></h2>
+      <p>Naším cieľom je poskytovať kvalitné služby za férové ceny. Nižšie nájdete základné hodinové sadzby a cenník pneuservisu.</p>
+    </div>
+
+    <div class="price-cards">
+      <div class="pcard reveal"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><h3>Mechanické práce</h3><div class="rate"><b>39 €</b><span>/ hodina</span></div><p>Opravy motora, podvozku, bŕzd, výfukov a ostatných mechanických celkov.</p></div>
+      <div class="pcard reveal d1"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></div><h3>Elektrikárske práce</h3><div class="rate"><b>45 €</b><span>/ hodina</span></div><p>Opravy elektroinštalácie a autoelektroniky vrátane diagnostiky elektriky.</p></div>
+      <div class="pcard reveal d2"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg></div><h3>Diagnostika vozidiel</h3><div class="rate"><b>30 €</b><span>/ úkon</span></div><p>Počítačová diagnostika porúch a kontrola riadiacich jednotiek vozidla.</p></div>
+    </div>
+
+    <div class="pneu reveal">
+      <div class="pneu-head"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M6 12c0-1.7.7-3.2 1.8-4.2"/><circle cx="12" cy="12" r="2"/><path d="M18 12c0 1.7-.7 3.2-1.8 4.2"/></svg></div><h3>Pneuservis — cenník</h3></div>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Rozmer kolesa</th>
+            <th scope="col">Prezutie / ks</th>
+            <th scope="col">Vyváženie / ks</th>
+            <th scope="col">Kompletné (4 ks)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>13" – 15"</td><td>8 €</td><td>6 €</td><td class="em">28 €</td></tr>
+          <tr><td>16" – 17"</td><td>10 €</td><td>8 €</td><td class="em">36 €</td></tr>
+          <tr><td>18" – 19"</td><td>13 €</td><td>10 €</td><td class="em">46 €</td></tr>
+          <tr><td>20" a viac</td><td>16 €</td><td>12 €</td><td class="em">56 €</td></tr>
+        </tbody>
+      </table>
+      <div class="price-note" style="color:#9aa39d"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Uskladnenie pneumatík už od 25 € / sezóna. Ceny sú orientačné vrátane DPH.</div>
+    </div>
+    <div class="price-note reveal"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Presnú cenu opravy určíme vždy po obhliadke vozidla. Pre flotilové služby nás kontaktujte pre ponuku na mieru.</div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="section gallery" id="galeria">
+  <div class="wrap">
+    <div class="s-head center reveal">
+      <div class="eyebrow"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Galéria</div>
+      <h2>Naša <em>prevádzka</em></h2>
+      <p>Plnevybavená dielňa, príjemná prijímacia kancelária a tím, ktorému záleží na každom detaile.</p>
+    </div>
+    <div class="gal-grid">
+      <div class="gal-item reveal"><img src="assets/autoflex-prevadzka.webp" alt="Prevádzka AutoFlex — Nájdete nás tu" width="1400" height="917" loading="lazy"><div class="gcap" aria-hidden="true"><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Nájdete nás tu</div></div>
+      <div class="gal-item reveal"><img src="assets/autoflex-kancelaria.webp" alt="Prijímacia kancelária AutoFlex" width="1400" height="933" loading="lazy"><div class="gcap" aria-hidden="true"><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Prijímacia kancelária</div></div>
+      <div class="gal-item reveal"><img src="assets/autoflex-dilna-1.webp" alt="Hlavná dielňa AutoFlex — Servis 1" width="1400" height="933" loading="lazy"><div class="gcap" aria-hidden="true"><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Servis 1</div></div>
+      <div class="gal-item reveal"><img src="assets/autoflex-dilna-2.webp" alt="Servis 2 a Servis 3 — AutoFlex Žilina" width="1400" height="933" loading="lazy"><div class="gcap" aria-hidden="true"><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Servis 2 + Servis 3</div></div>
+      <div class="gal-item reveal"><img src="assets/autoflex-praca.webp" alt="Práca — AutoFlex Žilina" width="1200" height="1600" loading="lazy"><div class="gcap" aria-hidden="true"><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Práca</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOOKING ============ -->
+<section class="section book" id="objednavka">
+  <div class="diag-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="grid">
+      <div class="info reveal">
+        <div class="eyebrow on-dark"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>Objednajte sa</div>
+        <h2>Dostaneme vás <em>späť na cestu</em></h2>
+        <p class="lead">Rezervujte si termín cez formulár, telefonicky alebo emailom. Vyberte dátum a čas, ktorý vám vyhovuje — o zvyšok sa postaráme.</p>
+        <div class="contact-row"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></div><div><small>Adresa</small><b>M. R. Štefánika 71, 010 01 Žilina</b></div></div>
+        <div class="contact-row"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><small>Telefón</small><b><a href="tel:+421903528064">+421 903 528 064</a></b></div></div>
+        <div class="contact-row"><div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div><div><small>Email</small><b><a href="mailto:autoflex@autoflex.sk">autoflex@autoflex.sk</a></b></div></div>
+      </div>
+
+      <div class="form">
+        <form id="bookForm" novalidate>
+          <div class="frow two">
+            <div>
+              <label for="meno">Meno a priezvisko *</label>
+              <input type="text" id="meno" name="meno" placeholder="Ján Vodič" autocomplete="name" required>
+            </div>
+            <div>
+              <label for="tel">Telefón *</label>
+              <input type="tel" id="tel" name="tel" placeholder="+421 9XX XXX XXX" autocomplete="tel" required>
+            </div>
+          </div>
+          <div class="frow two">
+            <div>
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="vas@email.sk" autocomplete="email">
+            </div>
+            <div>
+              <label for="vozidlo">Vozidlo (značka a model)</label>
+              <input type="text" id="vozidlo" name="vozidlo" placeholder="napr. Škoda Octavia">
+            </div>
+          </div>
+          <div class="frow three">
+            <div>
+              <label for="ecv">EČV vozidla</label>
+              <input type="text" id="ecv" name="ecv" placeholder="napr. ZA123AB" autocomplete="off" style="text-transform:uppercase">
+            </div>
+            <div>
+              <label for="servis">Typ servisu *</label>
+              <select id="servis" name="servis" required>
+                <option value="">Vyberte typ…</option>
+                <option>Štandardný servis</option>
+                <option>Urgentný servis</option>
+                <option>Pneuservis</option>
+                <option>Plnenie klimatizácie</option>
+                <option>Servisná prehliadka</option>
+                <option>STK</option>
+              </select>
+            </div>
+            <div>
+              <label for="datum">Preferovaný dátum</label>
+              <input type="date" id="datum" name="datum">
+            </div>
+          </div>
+          <div class="frow">
+            <label for="sprava">Popis problému</label>
+            <textarea id="sprava" name="sprava" placeholder="Krátko opíšte, s čím vám môžeme pomôcť…"></textarea>
+          </div>
+          <div class="form-foot">
+            <button type="submit" class="btn btn-green">Odoslať objednávku<svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg></button>
+            <p class="form-note">Ozveme sa vám čo najskôr a potvrdíme presný termín.</p>
+          </div>
+        </form>
+        <div class="ok" id="bookOk" role="alert" aria-live="polite" aria-atomic="true">
+          <div class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <h3>Objednávka odoslaná!</h3>
+          <p>Ďakujeme. Čoskoro vás kontaktujeme a potvrdíme termín servisu.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ftr" id="kontakt">
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">
+        <img src="assets/autoflex_logo_white.svg" alt="AutoFlex">
+        <p>Autoservis s tradíciou v Žiline. Mechanika, elektrika, diagnostika a pneuservis pod jednou strechou.</p>
+        <div class="ftr-social">
+          <h4>Sledujte nás</h4>
+          <div class="ftr-social-icons">
+            <a href="https://www.instagram.com/autoflex_zilina/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+            <a href="https://www.facebook.com/p/Autoflex-61571059417357/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <nav aria-label="Rýchla navigácia">
+        <h4>Navigácia</h4>
+        <ul>
+          <li><a href="#sluzby">Služby</a></li>
+          <li><a href="#o-nas">O nás</a></li>
+          <li><a href="#recenzie">Recenzie</a></li>
+          <li><a href="#cennik">Cenník</a></li>
+          <li><a href="#objednavka">Objednať sa</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Kontakt</h4>
+        <ul>
+          <li class="ci"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>M. R. Štefánika 71,<br>010 01 Žilina</li>
+          <li class="ci"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+421903528064">+421 903 528 064</a></li>
+          <li class="ci"><svg class="chev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:autoflex@autoflex.sk">autoflex@autoflex.sk</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Otváracie hodiny</h4>
+        <div class="hours">
+          <span>Pondelok – Piatok <b>8:00 – 17:00</b></span>
+          <span>Sobota <b>Zatvorené</b></span>
+          <span>Nedeľa <b>Zatvorené</b></span>
+        </div>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 AutoFlex, s.r.o. · IČO: 46101241 · Všetky práva vyhradené · <a href="ochrana-osobnych-udajov.html" style="color:inherit">Ochrana osobných údajov</a></span>
+      <img src="assets/logo-vector.svg" alt="" class="ftr-logo" aria-hidden="true">
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* header scroll state */
+  const hdr = document.getElementById('hdr');
+  const logoDark = hdr.querySelector('.logo-dark');
+  const logoGray = hdr.querySelector('.logo-gray');
+  const onScroll = () => {
+    const scrolled = window.scrollY > 40;
+    hdr.classList.toggle('scrolled', scrolled);
+    if (logoDark) logoDark.style.display = scrolled ? '' : 'none';
+    if (logoGray) logoGray.style.display = scrolled ? 'none' : 'block';
+  };
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  /* mobile menu */
+  const burger = document.getElementById('burger');
+  const mm = document.getElementById('mobileMenu');
+  const toggleMenu = (open) => {
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Zatvoriť menu' : 'Otvoriť menu');
+    mm.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  burger.addEventListener('click', () => toggleMenu(!mm.classList.contains('open')));
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => toggleMenu(false)));
+
+  /* active nav link via IntersectionObserver */
+  const sections = ['top', 'sluzby', 'o-nas', 'galeria', 'recenzie', 'cennik', 'kontakt'];
+  const navMap = {};
+  document.querySelectorAll('.nav-links a').forEach(a => { navMap[a.getAttribute('href').slice(1)] = a; });
+  const navObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        Object.values(navMap).forEach(a => a.classList.remove('active'));
+        const id = e.target.id;
+        if (navMap[id]) navMap[id].classList.add('active');
+        if (id === 'objednavka' && navMap['kontakt']) navMap['kontakt'].classList.add('active');
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  sections.forEach(id => { const el = document.getElementById(id); if (el) navObs.observe(el); });
+  const obj = document.getElementById('objednavka');
+  if (obj) navObs.observe(obj);
+
+  /* scroll reveal */
+  const revObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revObs.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -10% 0px', threshold: .08 });
+  document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
+
+  /* booking form — submit to Formspree */
+  const form = document.getElementById('bookForm');
+  const bookOk = document.getElementById('bookOk');
+  const required = ['meno', 'tel', 'servis'];
+
+  form.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    let valid = true;
+    required.forEach(id => {
+      const f = document.getElementById(id);
+      const bad = !f.value.trim();
+      f.classList.toggle('err', bad);
+      if (bad) valid = false;
+    });
+    const em = document.getElementById('email');
+    if (em.value.trim() && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em.value)) {
+      em.classList.add('err');
+      valid = false;
+    }
+    if (!valid) { form.querySelector('.err')?.focus(); return; }
+
+    const submitBtn = form.querySelector('[type="submit"]');
+    const originalHTML = submitBtn.innerHTML;
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = 'Odosielam…';
+
+    try {
+      const res = await fetch('https://formspree.io/f/xlgvqore', {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(form)
+      });
+      if (res.ok) {
+        form.style.display = 'none';
+        bookOk.classList.add('show');
+      } else {
+        const data = await res.json();
+        const msg = data.errors?.map(e => e.message).join(', ') || 'Odoslanie sa nepodarilo. Skúste prosím znova.';
+        alert(msg);
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalHTML;
+      }
+    } catch {
+      alert('Odoslanie sa nepodarilo. Skúste prosím znova alebo nás kontaktujte telefonicky.');
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalHTML;
+    }
+  });
+
+  form.querySelectorAll('input,select,textarea').forEach(f => {
+    f.addEventListener('input', () => f.classList.remove('err'));
+    f.addEventListener('change', () => f.classList.remove('err'));
+  });
+
+  /* Mobile: tap-toggle for index services cards */
+  document.querySelectorAll('.svc').forEach(function(card) {
+    card.addEventListener('click', function() {
+      if (!window.matchMedia('(hover: hover)').matches) {
+        card.classList.toggle('open');
+      }
+    });
+  });
+</script>
+</body>
+</html>
