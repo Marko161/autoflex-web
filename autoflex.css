@@ -117,7 +117,13 @@ a{color:inherit}
 .mobile-menu a{color:#fff;text-decoration:none;font-family:var(--f-display);font-style:italic;font-weight:700;
   font-size:34px;text-transform:uppercase;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08)}
 .mobile-menu a .chev{color:var(--green);width:18px;height:16px;margin-right:14px}
-.mobile-menu .mm-cta{margin-top:30px}
+.mobile-menu .mm-cta{
+  margin-top:30px;
+  font-family:var(--f-tech);
+  font-size:15px;
+  padding:15px 26px;
+  border-bottom:none;
+  align-self:flex-start}
 
 /* ============================================================
    HERO
@@ -422,6 +428,7 @@ a{color:inherit}
   .wrap{padding:0 22px}
   .hdr-inner{padding:16px 22px}
   .svc-grid,.part-grid{grid-template-columns:1fr 1fr}
+  .svc-grid{grid-auto-flow:row dense}
   .stats .wrap{grid-template-columns:1fr 1fr}
   .book .form{padding:26px;clip-path:none}
   .book .form .frow.two,.book .form .frow.three{grid-template-columns:1fr}
@@ -431,17 +438,25 @@ a{color:inherit}
   .ftr .top{grid-template-columns:1fr}
   .hero h1{font-size:clamp(40px,12vw,60px)}
 
-  /* ── Task 1: service card tap-to-reveal glass overlay ── */
+  /* ── service card tap-to-expand ── */
   .svc{cursor:pointer}
-  .svc p{position:absolute;inset:0;display:flex;align-items:center;
-    padding:16px 20px;margin:0;
-    background:rgba(63,171,62,.84);
-    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-    border:1px solid rgba(255,255,255,.22);
-    color:#fff;font-size:13px;line-height:1.55;
-    opacity:0;pointer-events:none;transition:opacity .22s ease;z-index:2}
-  .svc.open p,.svc:focus-visible p{opacity:1;pointer-events:auto}
-  .svc.open{z-index:10}
+  /* Non-photo cards: reveal text in flow below heading */
+  .svc:not(.svc-has-photo) p{
+    display:none;position:static;inset:auto;
+    margin:10px 0 0;padding:0;
+    background:none;backdrop-filter:none;-webkit-backdrop-filter:none;
+    border:none;color:var(--muted);font-size:13px;line-height:1.55;
+    opacity:1;pointer-events:auto;transition:none;z-index:auto}
+  .svc:not(.svc-has-photo).open p,
+  .svc:not(.svc-has-photo):focus-visible p{display:block}
+  .svc.open{z-index:10;grid-column:1 / -1}
+  /* Partners heading: full width so long text wraps on narrow screens */
+  .partners .s-head h2{flex-basis:100%;word-break:break-word}
+  /* Service cards: tighter padding + smaller heading so text fits in ~160px column */
+  .svc{padding:18px 12px}
+  .svc .ic{width:40px;height:40px;margin-bottom:10px}
+  .svc .ic svg{width:20px;height:20px}
+  .svc h3{font-size:15px}
 
   /* ── Task 2: pricing cards more compact ── */
   .pcard{padding:20px 18px}
@@ -496,17 +511,30 @@ a{color:inherit}
 .svc.svc-has-photo:hover .svc-bg{filter:blur(4px) saturate(.35) brightness(.7);opacity:.65}
 .svc.svc-has-photo:hover p{opacity:1;pointer-events:auto}
 
-/* Mobile: revert to standard look with subtle photo tint, green glass on tap */
+/* Mobile: photo cards with tap-to-expand text */
 @media(max-width:560px){
-  .svc.svc-has-photo{border-color:var(--line)}
-  .svc.svc-has-photo .svc-bg{opacity:.18;filter:saturate(.6) brightness(.9)}
-  .svc.svc-has-photo::before{backdrop-filter:none;-webkit-backdrop-filter:none;
-    background:rgba(14,17,16,.35);border-top:none}
-  .svc.svc-has-photo .ic{background:var(--mist);color:var(--ink);border:none}
-  .svc.svc-has-photo h3{color:var(--ink);text-shadow:none}
+  .svc.svc-has-photo{border-color:var(--line);min-height:160px}
+  /* More visible photo, less washed out */
+  .svc.svc-has-photo .svc-bg{opacity:.42;filter:saturate(.8) brightness(.62)}
+  .svc.svc-has-photo::before{display:none}
+  /* Green icon as on desktop */
+  .svc.svc-has-photo .ic{background:var(--green);color:#fff;border:none}
+  /* White heading readable over darker photo */
+  .svc.svc-has-photo h3{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.75)}
+  /* Description: in-flow, hidden by default, expands on tap */
   .svc.svc-has-photo p{
-    background:rgba(63,171,62,.84);
-    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+    display:none;position:relative;inset:auto;
+    margin:10px 0 0;padding:10px 12px;
+    background:rgba(14,17,16,.72);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border:none;color:#fff;font-size:13px;line-height:1.55;
+    opacity:1;pointer-events:auto;transition:none;z-index:3}
+  .svc.svc-has-photo.open p,
+  .svc.svc-has-photo:focus-visible p{display:block}
+  /* Blur photo more when card is open for better text contrast */
+  .svc.svc-has-photo.open .svc-bg{
+    filter:blur(4px) saturate(.4) brightness(.5);opacity:.6}
+  .svc.svc-has-photo.open h3{text-shadow:0 1px 6px rgba(0,0,0,.85)}
 }
 /* END SVC PHOTO MODE */
 

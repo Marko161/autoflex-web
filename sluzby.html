@@ -510,13 +510,18 @@
   }, { rootMargin: '0px 0px -10% 0px', threshold: .08 });
   document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
 
-  /* Touch tap-toggle for service card descriptions */
+  /* Touch tap-to-expand service entries (one open at a time) */
   (function() {
-    var isTouch = !window.matchMedia('(hover: hover)').matches;
     document.querySelectorAll('.svc-entry').forEach(function(card) {
       card.addEventListener('click', function() {
         if (!window.matchMedia('(hover: hover)').matches) {
-          card.classList.toggle('open');
+          var isOpen = card.classList.contains('open');
+          document.querySelectorAll('.svc-entry.open').forEach(function(c) {
+            c.classList.remove('open');
+          });
+          if (!isOpen) {
+            card.classList.add('open');
+          }
         }
       });
     });
